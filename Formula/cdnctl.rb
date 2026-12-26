@@ -1,8 +1,8 @@
 class Cdnctl < Formula
   desc "Official CLI for cdn.com.tr: CDN cache purge, container apps, object storage"
   homepage "https://cdn.com.tr"
-  url "https://github.com/mediatriple/cdnctl/archive/refs/tags/v0.41.2.tar.gz"
-  sha256 "672b6e657798092dcd83e90d0a60e08c366d74c1ad2d0e19fa2ef49ece8db65d"
+  url "https://github.com/mediatriple/cdnctl/archive/refs/tags/v0.42.0.tar.gz"
+  sha256 "9b8679f3c40b0d7b084a8382030a2b66036ef5a70c783f90926e137156eb09e6"
   license "MIT"
   head "https://github.com/mediatriple/cdnctl.git", branch: "main"
 
